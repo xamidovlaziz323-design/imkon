@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Imkon — Savdo markazi | Olmaliq</title>
+  <meta name="description" content="Olmaliq shahridagi Imkon savdo markazi — xarid, dam olish va qulaylik bir joyda.">
+  <style>
+    :root { --blue:#145c9e; --orange:#ff9d23; --dark:#17324d; --light:#f5f8fb; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:Arial, Helvetica, sans-serif; color:#243746; background:#fff; }
+    header { background:linear-gradient(120deg,var(--blue),#0d4378); color:white; }
+    nav { max-width:1100px; margin:auto; padding:18px 24px; display:flex; justify-content:space-between; align-items:center; }
+    nav strong { font-size:28px; letter-spacing:1px; }
+    nav ul { list-style:none; display:flex; gap:22px; }
+    nav a { color:white; text-decoration:none; font-weight:bold; }
+    .hero { max-width:1100px; min-height:470px; margin:auto; padding:70px 24px; display:grid; grid-template-columns:1.15fr .85fr; align-items:center; gap:40px; }
+    .hero h1 { font-size:58px; line-height:1.05; margin-bottom:18px; }
+    .hero p { font-size:20px; line-height:1.6; margin-bottom:28px; }
+    .btn { display:inline-block; background:var(--orange); color:#3a280c; text-decoration:none; padding:14px 24px; border-radius:8px; font-weight:bold; }
+    .hero-card { background:white; color:var(--dark); border-radius:18px; padding:28px; box-shadow:0 18px 40px #092e4f55; text-align:center; }
+    .hero-card .icon { font-size:70px; }
+    .hero-card h2 { margin:12px 0 8px; }
+    section { max-width:1100px; margin:auto; padding:70px 24px; }
+    section h2 { text-align:center; color:var(--dark); font-size:36px; margin-bottom:38px; }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+    .card { background:var(--light); border-radius:14px; padding:28px; text-align:center; border:1px solid #e6edf3; }
+    .card span { display:block; font-size:42px; margin-bottom:12px; }
+    .card h3 { color:var(--blue); margin-bottom:10px; }
+    .card p { line-height:1.55; }
+    .info { background:var(--light); }
+    .info-grid { max-width:1100px; margin:auto; display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+    .info-box { background:white; padding:30px; border-radius:14px; box-shadow:0 5px 20px #17324d10; }
+    .info-box h3 { color:var(--blue); margin-bottom:16px; }
+    .info-box p { line-height:1.8; }
+    footer { background:var(--dark); color:white; text-align:center; padding:28px 20px; }
+    @media (max-width:760px) {
+      nav ul { display:none; }
+      .hero { grid-template-columns:1fr; text-align:center; padding-top:45px; }
+      .hero h1 { font-size:42px; }
+      .cards, .info-grid { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <strong>IMKON</strong>
+      <ul>
+        <li><a href="#about">Biz haqimizda</a></li>
+        <li><a href="#services">Imkoniyatlar</a></li>
+        <li><a href="#contact">Aloqa</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <div>
+        <h1>Imkon savdo markazi</h1>
+        <p>Olmaliqda xarid, dam olish va qulaylik — hammasi bir joyda.</p>
+        <a class="btn" href="#contact">Biz bilan bog'laning</a>
+      </div>
+      <div class="hero-card">
+        <div class="icon">🛍️</div>
+        <h2>Har kuni ochiq</h2>
+        <p>09:00 — 21:00</p>
+      </div>
+    </div>
+  </header>
+
+  <section id="services">
+    <h2>Imkoniyatlarimiz</h2>
+    <div class="cards">
+      <div class="card"><span>🛒</span><h3>Xarid</h3><p>Keng tanlovdagi mahsulotlar va qulay narxlar.</p></div>
+      <div class="card"><span>🍽️</span><h3>Ovqatlanish</h3><p>Tez taomlar, kafelar va dam olish joylari.</p></div>
+      <div class="card"><span>🚗</span><h3>Qulaylik</h3><p>Bepul avtomobil to'xtash joyi va qulay kirish.</p></div>
+    </div>
+  </section>
+
+  <div class="info" id="about">
+    <section>
+      <h2>Biz haqimizda</h2>
+      <div class="info-grid">
+        <div class="info-box">
+          <h3>Qadimiy manzil</h3>
+          <p>Olmaliq shahar markazi va aholining qulay yurishi uchun qulay hudud.</p>
+        </div>
+        <div class="info-box" id="contact">
+          <h3>Aloqa</h3>
+          <p><strong>Manzil:</strong> Olmaliq shahri, Toshkent viloyati<br><strong>Ish vaqti:</strong> 09:00 — 21:00<br><strong>Telefon:</strong> +998 (00) 000-00-00</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2026 Imkon savdo markazi. Barcha huquqlar himoyalangan.</p>
+  </footer>
+</body>
+</html>
